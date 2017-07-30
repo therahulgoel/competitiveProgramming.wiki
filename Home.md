@@ -1,6 +1,10 @@
 Welcome to the competitive programming wiki!
 Below is the list of programs to get a hands on for competitive programming.
-
+> 
+👍   For all the theoretical stuff do checkout my posts on Medium.
+1. Data Structure : https://medium.com/@therahulgoel/csenotes-1-data-structures-27b9672d5c3a
+2. Algorithms : https://medium.com/@therahulgoel/csenotes-3-algorithms-33f966c975c9
+> 
 ***
 
 **1. Basic**
