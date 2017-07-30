@@ -28,11 +28,12 @@ Below is the list of programs to get a hands on for competitive programming.
 6. Print all permutation of given string
 
 **4. Pattern Printing**
-1. ...
+
+ ...
 
 **5. Recursion**
 
-1. ...
+...
 
 **6. Arrays**
 
@@ -49,7 +50,58 @@ Below is the list of programs to get a hands on for competitive programming.
 
 **8. Queue**
 
-1. ...
+...
+
+**9. Binary Tree**
+
+1. Test Binary creation with seven nodes in it
+2. Depth First Traversal (PreOrder, InOrder, PostOrder) - O(n) Time
+3. Breadth First Traversal Or Level Order Traversal  - O(n) Time
+4. Calculate of height of given Binary tree - O(n) Time
+5. Count Number of leaf nodes in given Binary tree  - O(n) Time
+6. Count Number of Non-Leaf or internal Nodes in given tree - O(n) Time
+
+**10. Searching**
+
+1. Linear Search "To search an element e in given array arr of size n" - O(n) Time
+2. Binary Search  - O(log(n)) Time
+
+**11. Sorting**
+
+1. Bubble Or Sinking Sort - O(n^n) Time
+2. Heap Sort - O(n^log(n)) Time
+3. Selection Sort - O(n^n) Time
+4. Insertion Sort   - O(n^n) Time
+5. Quick Sort   - O(n^n) Time
+6. Merge Sort
+7. Radix Sort 
+
+**12. Binary Search Tree**
+
+...
+
+**13. Graph**
+
+...
+
+**14. Heap**
+
+...
+
+**15. Matrix**
+
+...
+
+**16. Bit Manipulation**
+
+...
+
+
+
+    
+
+
+
 
 
 
