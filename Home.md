@@ -52,6 +52,19 @@ Below is the list of programs to get a hands on for competitive programming.
 
 ![](https://github.com/therahulgoel/competitiveProgramming/blob/master/competitiveProgramming/RelatedData/5.png)
 
+6. Print the pattern For input i.e. n :5
+
+![](https://github.com/therahulgoel/competitiveProgramming/blob/master/competitiveProgramming/RelatedData/6.png)
+ 
+7. Print the pattern For input i.e. n :5
+
+![](https://github.com/therahulgoel/competitiveProgramming/blob/master/competitiveProgramming/RelatedData/7.png)
+
+8. Print the pattern For input i.e. n :5
+
+![](https://github.com/therahulgoel/competitiveProgramming/blob/master/competitiveProgramming/RelatedData/8.png)
+
+ 
  ...
 
 **5. Recursion**
