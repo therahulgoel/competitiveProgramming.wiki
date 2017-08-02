@@ -41,7 +41,7 @@ Below is the list of programs to get a hands on for competitive programming.
 4. Print the pattern For input i.e. n :4
 ![](https://drive.google.com/file/d/0B8WmRRMPrHHURV9RLUg1OUY0RDA/view?usp=sharing)
 5. Print the pattern For input i.e. n :4
-![](https://drive.google.com/file/d/0B8WmRRMPrHHUZkVuVmh0OEN2eFE/view?usp=sharing)
+![](https://drive.google.com/file/d/0B8WmRRMPrHHUZkVuVmh0OEN2eFE/view)
 
  ...
 
