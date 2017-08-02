@@ -33,15 +33,24 @@ Below is the list of programs to get a hands on for competitive programming.
 
 **4. Pattern Printing**
 1. Print the pattern For input i.e. n :4
+
 ![](https://github.com/therahulgoel/competitiveProgramming/blob/master/competitiveProgramming/RelatedData/1.png)
+
 2. Print the pattern For input i.e. n :4
-![](https://drive.google.com/file/d/0B8WmRRMPrHHURGFqd041VkJQV00/view?usp=sharing)
+
+![](https://github.com/therahulgoel/competitiveProgramming/blob/master/competitiveProgramming/RelatedData/2.png)
+
 3. Print the pattern For input i.e. n :4
-![](https://drive.google.com/file/d/0B8WmRRMPrHHUSUU2ODZydi04R0k/view?usp=sharing)
+
+![](https://github.com/therahulgoel/competitiveProgramming/blob/master/competitiveProgramming/RelatedData/3.png)
+
 4. Print the pattern For input i.e. n :4
-![](https://drive.google.com/file/d/0B8WmRRMPrHHURV9RLUg1OUY0RDA/view?usp=sharing)
+
+![](https://github.com/therahulgoel/competitiveProgramming/blob/master/competitiveProgramming/RelatedData/4.png)
+
 5. Print the pattern For input i.e. n :4
-![](https://drive.google.com/file/d/0B8WmRRMPrHHUZkVuVmh0OEN2eFE/view)
+
+![](https://github.com/therahulgoel/competitiveProgramming/blob/master/competitiveProgramming/RelatedData/5.png)
 
  ...
 
