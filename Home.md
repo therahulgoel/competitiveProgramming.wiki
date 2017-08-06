@@ -125,6 +125,13 @@ Below is the list of programs to get a hands on for competitive programming.
 ...
 
 **15. Matrix**
+1. Read and print m*n matrix where m = number of rows, n = number of columns
+
+2. Multiplication and sum of two matrix A and B 
+
+3. Print Diagonals of given input matrix of size m*n
+
+4. Transpose of given matrix of size m*n 
 
 ...
 
