@@ -73,10 +73,34 @@ Below is the list of programs to get a hands on for competitive programming.
 
 **6. Arrays**
 
-1. Print all elements in given array - O(n) Time
-2. To Left - Rotate given array of size n by d elements - O(n) Time
-3. To cyclically Right- Rotate given array arr by one-element with size n - O(n) Time
-4. Search an element e in a sorted and rotated array arr with size n - O(log(n)) Time
+1. To Left - Rotate given array of size n by d elements With Different methods - O(n) Time
+
+2. To cyclically Right- Rotate given array arr by one-element with size n - O(n) Time
+
+3. Search an element d in a sorted and rotated array arr with size n - O(log(n)) Time
+
+4. To print all elements in given array - Time - O(n)
+
+5. Equilibrium point : In given array arr find position on which sum of all the left elements are equal to all the right elements if exists, if not return -1 Time - O(n)
+
+6. Missing number in given array - consider array contain elements from 1 t0 n-1 except one number missing Time - O(n)
+
+7. Kadane's algorithm : For given array arr (with +ve and -ve values) find contiguous sub-array with max sum.
+
+8. Find contiguous sub array which adds to given number. (Array contains only positive numbers)
+
+9. Find contiguous sub array which adds to given number. (Array may contain negative numbers as well)
+
+10. Program to sort the given array with only 0,1,2 in ascending order. Or (Dutch National Flag Problem)
+
+11. Leaders in Array : an element is leader if it is greater than all elements to its right side. Rightmost element in array is always leader. Time O(n)
+
+12. Find kth smallest element in given array of size n where k<n and all elements are distinct. 
+
+13. Find element that appears once in array, in which every other element appear thrice. Time - O(n)
+
+14. For an array in which every other element appear twice, find element that appears once. - Time O(n)
+
 
 **7. Stack**
 
@@ -110,7 +134,8 @@ Below is the list of programs to get a hands on for competitive programming.
 4. Insertion Sort   - O(n^n) Time
 5. Quick Sort   - O(n^n) Time
 6. Merge Sort
-7. Radix Sort 
+7. Counting Sort
+8. Radix Sort 
 
 **12. Binary Search Tree**
 
