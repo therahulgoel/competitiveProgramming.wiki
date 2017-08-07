@@ -71,7 +71,7 @@ Below is the list of programs to get a hands on for competitive programming.
 
 ...
 
-**6. Arrays**
+**6. Arrays** [link](https://github.com/therahulgoel/competitiveProgramming/tree/master/competitiveProgramming/competitiveProgramming/Array)
 
 1. To Left - Rotate given array of size n by d elements With Different methods - O(n) Time
 
