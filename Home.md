@@ -7,7 +7,7 @@ Below is the list of programs to get a hands on for competitive programming.
 > 
 ***
 
-**1. Basic**
+**1. [Basic](https://github.com/therahulgoel/competitiveProgramming/tree/master/competitiveProgramming/competitiveProgramming/Basic)**
 
 1. Print Hello world
 2. Count Number of digits in given number n
