@@ -23,13 +23,29 @@ Below is the list of programs to get a hands on for competitive programming.
 7. Sum of n natural numbers
 
 **3. String**
-
 1. Number of characters in given string
+
 2. Reverse of given string
+
 3. Reverse of given sentence
-4. Occurrence/Frequency of every distinct character in given string
-5. Return max occurring char in given string
-6. Print all permutation of given string
+
+4. Occurence/Frequency of every distinct character in given string
+
+5. Return maximum occurring character in given string
+
+6. To print all permutations of given string
+
+7. Paranenthesis chacker : for given expression check if given expression is in correct order of { } ( ) [] Print Balanced if yes or print not Balanced
+
+8. Reverse words of given sentence
+
+9. Remove all adjacent duplicates from given string with recursion
+
+10. Longest common subsequence in given String
+
+11. Longest common Substring in given string
+
+12. Remove all the duplicates from given string With order of characters same as original order.
 
 **4. Pattern Printing**
 1. Print the pattern For input i.e. n :4
