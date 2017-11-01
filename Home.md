@@ -85,6 +85,22 @@ Below is the list of programs to get a hands on for competitive programming.
 
 **5. Recursion**
 
+1. Sum of numbers from given list of elements of size N using recursion
+
+2. Sum of first N natural numbers using recursion
+
+3. Count Number of characters in given string using recursion
+
+4. Reverse of given string using recusion
+
+5. Power p of given number n Pow(n,p)
+
+6. Factorial of given number n
+
+7. Nth Fibonacci Term from fibonacci series
+
+8. Return all the words from a given sentence
+
 ...
 
 **6. Arrays** [link](https://github.com/therahulgoel/competitiveProgramming/tree/master/competitiveProgramming/competitiveProgramming/Array)
